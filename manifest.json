@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "豆瓣租房筛选器",
+  "version": "0.2.0",
+  "description": "在豆瓣租房小组中按关键词、区域、预算和正文信息汇总筛选帖子。",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "https://www.douban.com/*",
+    "https://m.douban.com/*"
+  ],
+  "action": {
+    "default_title": "打开豆瓣租房筛选器"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.douban.com/group/*"],
+      "js": ["core.js", "content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+npm-debug.log*
+
+# Generated release bundles and document artifacts.
+outputs/
+work/
+
+# Local browser extension build folders.
+*.crx
+*.pem

@@ -1,0 +1,205 @@
+#drf-launcher,
+#drf-panel,
+#drf-panel * {
+  box-sizing: border-box;
+}
+
+#drf-launcher {
+  position: fixed;
+  z-index: 2147483646;
+  right: 22px;
+  bottom: 24px;
+  border: 0;
+  border-radius: 999px;
+  padding: 11px 18px;
+  color: #fff;
+  background: #087b55;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  font: 600 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#drf-panel {
+  position: fixed;
+  z-index: 2147483647;
+  top: 16px;
+  right: 16px;
+  width: min(410px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  color: #26332f;
+  background: #fbfdfc;
+  border: 1px solid #cfddd7;
+  border-radius: 14px;
+  box-shadow: 0 18px 55px rgba(23, 52, 42, 0.24);
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#drf-panel[hidden],
+#drf-launcher[hidden] {
+  display: none !important;
+}
+
+.drf-header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 18px;
+  background: #087b55;
+  color: #fff;
+}
+
+.drf-header strong,
+.drf-header small {
+  display: block;
+}
+
+.drf-header strong {
+  font-size: 17px;
+}
+
+.drf-header small {
+  margin-top: 2px;
+  opacity: 0.78;
+}
+
+.drf-icon-button {
+  border: 0;
+  color: #fff;
+  background: transparent;
+  cursor: pointer;
+  font-size: 26px;
+  line-height: 1;
+}
+
+#drf-form {
+  display: grid;
+  gap: 12px;
+  padding: 16px 18px 12px;
+}
+
+#drf-form label {
+  display: grid;
+  gap: 5px;
+  color: #40534c;
+  font-weight: 600;
+}
+
+#drf-form input,
+#drf-form select {
+  width: 100%;
+  height: 38px;
+  border: 1px solid #b9cbc4;
+  border-radius: 8px;
+  padding: 0 10px;
+  color: #243c33;
+  background: #fff;
+  font: inherit;
+}
+
+#drf-form input:focus,
+#drf-form select:focus {
+  border-color: #087b55;
+  outline: 2px solid rgba(8, 123, 85, 0.15);
+}
+
+.drf-inline {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.drf-primary {
+  height: 40px;
+  border: 0;
+  border-radius: 9px;
+  color: #fff;
+  background: #087b55;
+  cursor: pointer;
+  font: 700 14px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.drf-primary:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+#drf-status {
+  margin: 0 18px 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: #53645e;
+  background: #edf3f0;
+}
+
+#drf-status[data-type="error"] {
+  color: #8c2f26;
+  background: #fff0ed;
+}
+
+#drf-status[data-type="success"] {
+  color: #17613f;
+  background: #e6f5ed;
+}
+
+#drf-results {
+  padding: 0 18px 12px;
+}
+
+.drf-result-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.drf-result-list li {
+  padding: 11px 12px;
+  border: 1px solid #dce7e2;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.drf-result-list a {
+  color: #087b55;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.drf-result-list a:hover {
+  text-decoration: underline;
+}
+
+.drf-result-list mark {
+  padding: 0 2px;
+  color: inherit;
+  background: #fff1a8;
+}
+
+.drf-result-meta {
+  margin-top: 5px;
+  color: #75817c;
+  font-size: 12px;
+}
+
+.drf-result-details {
+  margin-top: 7px;
+  color: #40534c;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.drf-empty {
+  color: #6f7e78;
+  text-align: center;
+}
+
+#drf-panel footer {
+  padding: 11px 18px 14px;
+  border-top: 1px solid #e1e9e5;
+  color: #7b8883;
+  font-size: 12px;
+}
